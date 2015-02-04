@@ -3,6 +3,8 @@ Codeacademy
 
 ## Create new free account
 GitHub
+BitBucket
+Parse
 
 ## Downloads
 SourceTree
