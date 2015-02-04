@@ -14,3 +14,6 @@ Web Storm
 Coderbyte
 Codeschool
 W3schools.com
+
+## Books
+Head Start Javascript Proramming: http://cloud.piwikfree.com/data/public/83a4f3.php
