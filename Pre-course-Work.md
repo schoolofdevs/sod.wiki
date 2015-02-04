@@ -2,18 +2,17 @@
 * Codeacademy
 
 ## Create new free account
-* GitHub
-* BitBucket
-* Parse
-* * http://webdevinthecloud.com/2014/01/31/web-development-in-the-cloud-interactive-html-from-your-desktop-or-mobile-device-using-parse/
+* [GitHub](http://github.com)
+* [BitBucket](http://bitbucket.org)
+* [Parse](http://parse.com)
 
 ## Downloads
 * SourceTree
 * Web Storm
 
 ## Practice
-* Coderbyte
-* Codeschool
+* [Coderbyte](http://coderbyte.com)
+* [Codeschool](http://codeschool.com)
 * W3schools.com
 
 ## Books
