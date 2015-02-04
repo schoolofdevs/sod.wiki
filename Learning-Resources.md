@@ -7,7 +7,7 @@
 [Javascript Koans](https://github.com/mrdavidlaing/javascript-koans) - Exercises that you can use to practice testing
 
 ## Jquery
-[JQuery API Documentation](http://api.jquery.com/)
+[JQuery API Documentation](http://api.jquery.com/) - Documentation for all jquery tags
 
 ## AngularJS
 
