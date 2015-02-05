@@ -23,6 +23,7 @@
 ## AngularJS
 * [Projects using Angular](https://github.com/angular/angular.js/wiki/Projects-using-AngularJS)
 * [Projects built with Angular](https://builtwith.angularjs.org/)
+* [Jquery vs. Angular comparison](https://www.airpair.com/angularjs/posts/jquery-angularjs-comparison-migration-walkthrough)
 
 ## NodeJS
 
