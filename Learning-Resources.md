@@ -16,8 +16,9 @@
 * [JQuery API Documentation](http://api.jquery.com/) - Documentation for all jquery tags
 
 ## Ajax
-* [http://webdesign.about.com/od/ajax/a/aa101705.htm](http://webdesign.about.com/od/ajax/a/aa101705.htm)
-* [https://en.wikipedia.org/wiki/Ajax_%28programming%29](https://en.wikipedia.org/wiki/Ajax_%28programming%29)
+* [Intro to Ajax](http://webdesign.about.com/od/ajax/a/aa101705.htm)
+* [Ajax Wikipedia](https://en.wikipedia.org/wiki/Ajax_%28programming%29)
+* [Jquery and Ajax tutorial on Youtube](https://www.youtube.com/watch?v=Ku9TQf-JSGc&list=PLHPcpp4e3JVpXbtgyD-k-nCmwpbbMIHOh)
 
 ## AngularJS
 
