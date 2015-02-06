@@ -33,3 +33,5 @@
 ## Various Tools/Packages
 * [Sass](http://sass-lang.com) - CSS Pre-processor. Create CSS modules and use mixins to create CSS on the fly.
 * [GulpJS](http://gulpjs.com) - Automation tool running on NodeJS. Helps you optimize images, concatenate, minify JS/HTML files, auto-refresh, and more.
+* [Bower](http://bower.io/) - Front-end library package manager
+* [Yeoman](http://yeoman.io/) - Web app scaffolding tool. Download generators (similar to Angular-seed) and create an app with all the dependencies that you need.
