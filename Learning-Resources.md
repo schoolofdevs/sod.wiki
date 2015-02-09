@@ -25,6 +25,7 @@
 * [Projects built with Angular](https://builtwith.angularjs.org/)
 * [Jquery vs. Angular comparison](https://www.airpair.com/angularjs/posts/jquery-angularjs-comparison-migration-walkthrough)
 * [Angular Brief Summary](http://stephanebegaudeau.tumblr.com/post/48776908163/everything-you-need-to-understand-to-start-with)
+* [Angular Reference](https://docs.angularjs.org/api/ng/directive/ngModel)
 
 ## NodeJS
 
